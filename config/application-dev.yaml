@@ -1,0 +1,21 @@
+app:
+  name: "ai-genai-voice-agents"
+stt:
+  provider: "deepgram"
+  model: "nova-2"
+tts:
+  provider: "elevenlabs"
+llm:
+  provider: "anthropic"
+  model: "claude-sonnet-4-20250514"
+conversation:
+  silence_threshold_ms: 2000
+  max_turns: 20
+api:
+  host: "127.0.0.1"
+  port: 8000
+  reload: true
+logging:
+  level: "DEBUG"
+  format: "text"
+  file: "logs/app-dev.log"

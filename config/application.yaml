@@ -1,0 +1,47 @@
+app:
+  name: "ai-genai-voice-agents"
+  version: "1.0.0"
+
+stt:
+  provider: "deepgram"
+  language: "en"
+  model: "nova-2"
+  sample_rate: 16000
+  channels: 1
+  encoding: "linear16"
+
+tts:
+  provider: "elevenlabs"
+  voice_id: "21m00Tcm4TlvDq8ikWAM"
+  model: "eleven_turbo_v2_5"
+  output_format: "mp3_44100_128"
+  stability: 0.5
+  similarity_boost: 0.75
+
+llm:
+  provider: "anthropic"
+  model: "claude-sonnet-4-20250514"
+  temperature: 0.7
+  max_tokens: 1024
+  system_message: "You are a helpful voice assistant. Keep responses concise and conversational."
+
+conversation:
+  silence_threshold_ms: 1500
+  max_turns: 50
+  interrupt_enabled: true
+  greeting: "Hello! How can I help you today?"
+
+rag:
+  enabled: false
+  collection_name: "voice_docs"
+  top_k: 3
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  reload: false
+
+logging:
+  level: "INFO"
+  format: "json"
+  file: "logs/app.log"
