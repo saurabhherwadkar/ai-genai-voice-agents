@@ -2,6 +2,19 @@
 
 Real-time voice AI agent framework with STT→LLM→TTS pipeline, WebSocket streaming, conversation management, and voice-enabled RAG.
 
+## Key Learning Objectives
+
+- Understand end-to-end speech-to-text (STT) integration using streaming providers like Deepgram Nova-2 and batch providers like OpenAI Whisper
+- Implement text-to-speech (TTS) synthesis with multiple providers (ElevenLabs, OpenAI TTS-1) and learn trade-offs between latency, quality, and cost
+- Build real-time audio streaming over WebSockets for low-latency bidirectional voice communication
+- Design conversation state machines with turn-taking, silence detection, and user interrupt handling
+- Orchestrate a full STT to LLM to TTS pipeline that chains audio input through language models to audio output seamlessly
+- Apply voice UI patterns including barge-in support, graceful fallback between providers, and adaptive response timing
+- Integrate LLMs (Claude, GPT) as the conversational reasoning layer within a voice agent architecture
+- Implement voice-enabled Retrieval-Augmented Generation (RAG) for document question-answering through speech
+- Structure a production-grade FastAPI application with async endpoints, dependency injection, and configuration management
+- Deploy containerized voice agent services using Docker Compose with health checks and environment-based configuration
+
 ## Table of Contents
 
 1. [Overview](#overview)
