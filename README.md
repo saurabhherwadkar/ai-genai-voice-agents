@@ -2,7 +2,7 @@
 
 Real-time voice AI agent framework with STT→LLM→TTS pipeline, WebSocket streaming, conversation management, and voice-enabled RAG.
 
-## Key Learning Objectives
+## Objectives
 
 - Understand end-to-end speech-to-text (STT) integration using streaming providers like Deepgram Nova-2 and batch providers like OpenAI Whisper
 - Implement text-to-speech (TTS) synthesis with multiple providers (ElevenLabs, OpenAI TTS-1) and learn trade-offs between latency, quality, and cost
